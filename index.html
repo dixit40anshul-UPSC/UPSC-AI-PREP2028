@@ -218,7 +218,26 @@ function renderQuestion(){currentList=getQuestions();let q=currentList[qIndex];i
  document.getElementById("prevBtn").disabled=qIndex===0;document.getElementById("nextBtn").disabled=qIndex>=currentList.length-1;document.getElementById("prevBtn").onclick=()=>{qIndex=Math.max(0,qIndex-1);renderQuestion()};document.getElementById("nextBtn").onclick=nextQuestion;
  document.getElementById("practiceStats").innerHTML=kpi("Attempted",attempted().length)+kpi("Accuracy",attempted().length?accuracy()+"%":"—");document.getElementById("questionNav").innerHTML=currentList.map((x,i)=>`<button class="btn smallbtn" style="${i===qIndex?"background:#285ca8;color:white":rec(x).answer!==undefined?"background:#eaf7ef":""}" onclick="qIndex=${i};renderQuestion()">${i+1}</button>`).join("");
 }
-function answerQuestion(q,i){let r=rec(q);if(r.answer!==undefined)return;r.answer=i;r.date=today();r.skipped=false;setRec(q,r);db.activity[today()]=(db.activity[today()]||0)+1;saveDB();renderQuestion();if(i!==q.answer&&db.settings.immediate)showExplain(q.id);renderDashboard()}
+function answerQuestion(q,i){
+  if(q.answer===undefined || q.answer===null || q.answer<0){
+    alert("Answer key is pending verification. This question cannot be scored yet.");
+    return;
+  }
+
+  let r=rec(q);
+  if(r.answer!==undefined)return;
+
+  r.answer=i;
+  r.date=today();
+  r.skipped=false;
+  setRec(q,r);
+  db.activity[today()]=(db.activity[today()]||0)+1;
+  saveDB();
+  renderQuestion();
+
+  if(i!==q.answer&&db.settings.immediate)showExplain(q.id);
+  renderDashboard();
+}
 function updateAssessment(q,key,value){let r=rec(q);r[key]=value;setRec(q,r)}
 function explanationHTML(q){return `<h4>Explanation</h4>${q.explain.map(x=>`<p>${esc(x)}</p>`).join("")}<p><strong>Why this question?</strong> ${esc(q.why)}</p><p><strong>Resource:</strong> ${esc(q.resource)}</p><p><strong>Month/year:</strong> ${esc(q.date)}</p>`}
 function showExplain(id){let q=allQuestions().find(x=>x.id===id);if(!q)return;let r=rec(q);r.revealed=true;setRec(q,r);let el=document.getElementById("explainText");if(el)el.innerHTML=explanationHTML(q)}
