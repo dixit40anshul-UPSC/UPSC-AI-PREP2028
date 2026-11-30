@@ -1,0 +1,35 @@
+{
+  "question_id": "",
+  "year": 0,
+  "paper": "GS1",
+  "question_number": 0,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "question_type": "",
+  "difficulty": "",
+  "english": {
+    "question": "",
+    "options": {
+      "A": "",
+      "B": "",
+      "C": "",
+      "D": ""
+    }
+  },
+  "hindi": {
+    "question": "",
+    "options": {
+      "A": "",
+      "B": "",
+      "C": "",
+      "D": ""
+    }
+  },
+  "correct_answer": "",
+  "explanation_english": "",
+  "explanation_hindi": "",
+  "source_url": "",
+  "answer_key_reference": "",
+  "verification_status": "pending"
+}
