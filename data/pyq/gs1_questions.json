@@ -1,7 +1,105 @@
+
 {
   "exam": "UPSC Civil Services Preliminary Examination",
   "paper": "General Studies Paper I",
   "coverage": "2011-2025",
   "languages": ["English", "Hindi"],
-  "questions": []
+  "questions": [
+    {
+      "question_id": "UPSC-CSP-2025-GS1-A-Q001",
+      "year": 2025,
+      "paper": "GS1",
+      "question_number": 1,
+      "subject": "Economy",
+      "topic": "Financial Markets and Investment",
+      "subtopic": "Alternative Investment Funds",
+      "question_type": "count_based",
+      "difficulty": "unrated",
+      "english": {
+        "question": "With reference to investments, consider the following:",
+        "statements": [
+          "I. Bonds",
+          "II. Hedge Funds",
+          "III. Stocks",
+          "IV. Venture Capital"
+        ],
+        "options": {
+          "A": "Only one",
+          "B": "Only two",
+          "C": "Only three",
+          "D": "All four"
+        }
+      },
+      "hindi": {
+        "question": "निवेश के संदर्भ में, निम्नलिखित पर विचार कीजिए :",
+        "statements": [
+          "I. बॉन्ड",
+          "II. प्रतिरक्षा निधियाँ (हेज फंड्स)",
+          "III. स्टॉक",
+          "IV. जोखिम पूँजी"
+        ],
+        "options": {
+          "A": "केवल एक",
+          "B": "केवल दो",
+          "C": "केवल तीन",
+          "D": "सभी चार"
+        }
+      },
+      "correct_answer": "",
+      "explanation_english": "",
+      "explanation_hindi": "",
+      "source_url": "",
+      "answer_key_reference": "",
+      "verification_status": "pending"
+    },
+    {
+      "question_id": "UPSC-CSP-2025-GS1-A-Q002",
+      "year": 2025,
+      "paper": "GS1",
+      "question_number": 2,
+      "subject": "Economy",
+      "topic": "Reserve Bank of India",
+      "subtopic": "Sources of Income of RBI",
+      "question_type": "code_based",
+      "difficulty": "unrated",
+      "english": {
+        "question": "Which of the following are the sources of income for the Reserve Bank of India?",
+        "statements": [
+          "I. Buying and selling Government bonds",
+          "II. Buying and selling foreign currency",
+          "III. Pension fund management",
+          "IV. Lending to private companies",
+          "V. Printing and distributing currency notes"
+        ],
+        "options": {
+          "A": "I and II only",
+          "B": "II, III and IV",
+          "C": "I, III, IV and V",
+          "D": "I, II and V"
+        }
+      },
+      "hindi": {
+        "question": "निम्नलिखित में कौन-कौन से, भारतीय रिजर्व बैंक की आय के स्रोत हैं?",
+        "statements": [
+          "I. सरकारी बॉन्डों का क्रय और विक्रय",
+          "II. विदेशी मुद्रा का क्रय और विक्रय",
+          "III. पेंशन निधि प्रबंधन",
+          "IV. निजी कंपनियों को ऋण देना",
+          "V. करेंसी नोटों का मुद्रण और वितरण"
+        ],
+        "options": {
+          "A": "केवल I और II",
+          "B": "II, III और IV",
+          "C": "I, III, IV और V",
+          "D": "I, II और V"
+        }
+      },
+      "correct_answer": "",
+      "explanation_english": "",
+      "explanation_hindi": "",
+      "source_url": "",
+      "answer_key_reference": "",
+      "verification_status": "pending"
+    }
+  ]
 }
