@@ -3,91 +3,107 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>PRELIMS28 | History Practice</title>
+<meta name="theme-color" content="#142b4b">
+<title>PRELIMS28 | UPSC Prelims 2027</title>
 <style>
-:root{--bg:#f4f6f8;--card:#fff;--ink:#17212b;--muted:#667085;--line:#e3e8ee;--blue:#2457a7;--blue2:#eaf1ff;--green:#18794e;--greenbg:#e9f7ef;--red:#b42318;--redbg:#fff0ef;--gold:#8a5b00}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
-header{background:#132b4a;color:#fff;padding:24px max(20px,calc((100% - 980px)/2))}
-header .eyebrow{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:#b8c9e4;font-weight:700}
-header h1{margin:5px 0;font-size:clamp(1.5rem,4vw,2.1rem)}header p{margin:0;color:#d5dfed}
-main{max-width:980px;margin:24px auto;padding:0 16px 50px}.topbar{display:flex;gap:12px;justify-content:space-between;align-items:center;flex-wrap:wrap;margin-bottom:16px}
-.pill{background:#e8eef7;color:#23436c;padding:5px 11px;border-radius:999px;font-size:.8rem;font-weight:700}
-.progress{height:8px;background:#e2e7ee;border-radius:99px;overflow:hidden;flex:1;min-width:130px}.progress span{display:block;height:100%;background:#3e72bd;width:0;transition:width .2s}
-.layout{display:grid;grid-template-columns:minmax(0,1fr) 245px;gap:18px}.card,.sidecard{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 3px 12px #17212b08}
-.card{padding:clamp(18px,3vw,30px)}.sidecard{padding:18px;height:max-content}.meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:14px}.tag{font-size:.78rem;color:#365477;background:#edf3fa;padding:4px 9px;border-radius:7px;font-weight:700}
-h2{font-size:1.22rem;line-height:1.4;margin:0 0 18px}.statements{padding-left:24px;margin:0 0 18px}.statements li{padding:3px 0}
-.options{display:grid;gap:9px}.option{width:100%;display:flex;gap:12px;align-items:flex-start;text-align:left;border:1px solid var(--line);background:#fff;border-radius:11px;padding:12px 14px;color:var(--ink);font:inherit;cursor:pointer}
-.option:hover:not(:disabled){border-color:#7c9bc9;background:#f8faff}.letter{font-weight:800;color:#3c526d;min-width:22px}.option.correct{border:2px solid var(--green);background:var(--greenbg)}.option.wrong{border:2px solid var(--red);background:var(--redbg)}.option:disabled{cursor:default}
-.feedback{margin-top:16px;padding:15px;border-radius:12px;background:#f5f7fa;border:1px solid var(--line)}.feedback.good{background:var(--greenbg);border-color:#b8e3c9}.feedback.bad{background:var(--redbg);border-color:#f2c2bd}
-.feedback h3{margin:0 0 7px;font-size:1rem}.feedback p{margin:6px 0}.hidden{display:none!important}
-.explainbtn,button.nav,button.secondary{border:1px solid #cbd5e1;background:#fff;color:#21364f;border-radius:9px;padding:9px 13px;font-weight:700;cursor:pointer}
-.explainbtn{background:var(--blue);color:#fff;border-color:var(--blue);margin-top:10px}.navrow{display:flex;justify-content:space-between;gap:10px;margin-top:22px}.nav.primary{background:var(--blue);color:#fff;border-color:var(--blue)}button:disabled{opacity:.45;cursor:not-allowed}
-details{border-top:1px solid var(--line);margin-top:20px;padding-top:15px}summary{cursor:pointer;font-weight:800}.why{margin-top:12px;background:#f8fafc;border-radius:10px;padding:13px}.why p{margin:6px 0}.why strong{color:#314d70}
-.assess{border-top:1px solid var(--line);margin-top:20px;padding-top:16px}.assess h3{font-size:1rem;margin:0 0 12px}.field{margin:12px 0}.field label{display:block;font-weight:700;font-size:.9rem;margin-bottom:7px}.choices{display:flex;gap:8px;flex-wrap:wrap}.choices label{border:1px solid var(--line);border-radius:8px;padding:7px 10px;font-size:.88rem;cursor:pointer}.choices input{accent-color:var(--blue);margin-right:5px}
-.sidecard h3{margin:0 0 12px;font-size:1rem}.sidecard p{font-size:.88rem;color:var(--muted)}.stats{display:grid;grid-template-columns:1fr 1fr;gap:9px}.stat{background:#f5f7fa;padding:10px;border-radius:9px}.stat b{display:block;font-size:1.25rem}.stat span{font-size:.75rem;color:var(--muted)}.jump{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:14px}.jump button{padding:7px 0;border:1px solid var(--line);border-radius:7px;background:#fff;cursor:pointer}.jump button.current{background:var(--blue);color:white}.jump button.done{border-color:#7dbb98;background:#eff9f2}
-.small{font-size:.8rem;color:var(--muted)}.reset{margin-top:14px;width:100%}footer{text-align:center;color:var(--muted);font-size:.8rem;padding:20px}
-@media(max-width:760px){.layout{grid-template-columns:1fr}.sidecard{order:-1}.sidecard .stats{grid-template-columns:repeat(4,1fr)}.sidecard .small.hide-mobile{display:none}}
+:root{--navy:#142b4b;--blue:#285ca8;--blue-soft:#edf3ff;--bg:#f4f6fa;--card:#fff;--ink:#172334;--muted:#657287;--line:#e2e7ef;--green:#16804e;--green-bg:#eaf7ef;--red:#b42318;--red-bg:#fff0ee;--amber:#9a6500;--amber-bg:#fff7e6;--shadow:0 8px 26px #142b4b0c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{background:var(--navy);color:white;padding:22px max(18px,calc((100% - 1180px)/2));display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px}.logo{width:42px;height:42px;border-radius:13px;background:#ffffff1c;display:grid;place-items:center;font-weight:900;font-size:20px}.eyebrow{font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:#c4d4ea;font-weight:800}header h1{margin:1px 0;font-size:24px}header p{margin:0;color:#d7e1ef;font-size:13px}.header-right{font-size:12px;color:#d7e1ef}
+main{max-width:1180px;margin:20px auto;padding:0 15px 45px}
+.nav{display:flex;gap:7px;overflow:auto;padding:5px 0 14px}.nav button{white-space:nowrap;border:1px solid var(--line);background:#fff;border-radius:10px;padding:10px 13px;color:#34445d;font-weight:750;cursor:pointer}.nav button.active{background:var(--blue);color:white;border-color:var(--blue)}
+.page{display:none}.page.active{display:block}.grid{display:grid;gap:14px}.grid.kpis{grid-template-columns:repeat(4,1fr)}.grid.two{grid-template-columns:1.3fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--shadow);min-width:0}.card h2,.card h3{margin:0 0 12px}.card h2{font-size:18px}.card h3{font-size:15px}.muted,.small{color:var(--muted)}.small{font-size:12px}.kpi-label{font-size:12px;color:var(--muted);font-weight:700}.kpi-value{font-size:27px;font-weight:850;line-height:1.2;margin-top:5px}.kpi-note{font-size:11px;color:var(--muted);margin-top:5px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.btn{border:1px solid #cbd5e1;background:white;color:#243a59;border-radius:9px;padding:9px 13px;font-weight:750;cursor:pointer}.btn.primary{background:var(--blue);border-color:var(--blue);color:#fff}.btn.danger{color:var(--red);border-color:#efc4c0}.btn:disabled{opacity:.45;cursor:not-allowed}.btn.smallbtn{padding:6px 9px;font-size:12px}
+.progress{height:8px;background:#e9edf3;border-radius:20px;overflow:hidden}.progress span{height:100%;display:block;background:var(--blue);width:0}
+.subject-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.subject{border:1px solid var(--line);border-radius:12px;padding:12px;background:#fff}.subject strong{display:block}.subject .small{margin-top:3px}.tag{display:inline-block;border-radius:7px;background:#edf2f8;color:#3a5578;padding:4px 8px;font-size:11px;font-weight:800;margin:2px 4px 2px 0}.tag.green{background:var(--green-bg);color:var(--green)}.tag.red{background:var(--red-bg);color:var(--red)}.tag.amber{background:var(--amber-bg);color:var(--amber)}
+.barlist{display:grid;gap:11px}.barrow{display:grid;grid-template-columns:125px 1fr 45px;align-items:center;gap:9px;font-size:12px}.bartrack{height:9px;border-radius:20px;background:#edf0f5;overflow:hidden}.barfill{height:100%;background:#4e7dc1;border-radius:20px}
+canvas{width:100%;height:210px;display:block}.heatmap{display:grid;grid-template-columns:repeat(14,1fr);gap:5px}.heat{aspect-ratio:1;border-radius:4px;background:#edf0f4}.heat[data-v="1"]{background:#d8e6fa}.heat[data-v="2"]{background:#9dbce9}.heat[data-v="3"]{background:#5689ce}.heat[data-v="4"]{background:#2457a7}
+.question-layout{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:14px}.qmeta{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:12px}.question-title{font-size:18px;line-height:1.45;margin:0 0 12px}.statements{padding-left:22px}.statements li{padding:3px 0}.options{display:grid;gap:8px;margin-top:12px}.option{width:100%;display:flex;gap:10px;text-align:left;background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px;font:inherit;cursor:pointer;color:var(--ink)}.option.correct{border:2px solid var(--green);background:var(--green-bg)}.option.wrong{border:2px solid var(--red);background:var(--red-bg)}.option:disabled{cursor:default}.letter{font-weight:850;min-width:20px}.feedback{padding:12px;border-radius:10px;margin-top:12px;background:#f4f6f9;border:1px solid var(--line)}.feedback.good{background:var(--green-bg)}.feedback.bad{background:var(--red-bg)}
+.field{margin:12px 0}.field label{display:block;font-weight:750;font-size:13px;margin-bottom:6px}.choices{display:flex;gap:10px;flex-wrap:wrap}.choices label{font-size:13px}.choices input{accent-color:var(--blue)}select,input[type=text],input[type=number]{padding:9px;border:1px solid #ccd5e1;border-radius:8px;background:white;max-width:100%}
+.checkgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.check{border:1px solid var(--line);padding:9px;border-radius:9px;font-size:13px}.check input{margin-right:7px;accent-color:var(--blue)}
+.list{display:grid;gap:8px}.listitem{border:1px solid var(--line);border-radius:10px;padding:11px;display:flex;justify-content:space-between;align-items:center;gap:12px}.empty{padding:20px;text-align:center;color:var(--muted);border:1px dashed #ccd5e1;border-radius:12px}
+.flashcard{min-height:210px;display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(145deg,#f1f5ff,#fff);border:1px solid #dce6f7;border-radius:16px;padding:25px;cursor:pointer}.flashcard .face{font-size:20px;font-weight:800;max-width:600px}.flashcard .hint{font-size:11px;color:var(--muted);margin-top:14px}
+.badgebox{border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}.badgebox .emoji{font-size:25px}.badgebox strong{display:block;font-size:13px}.badgebox span{font-size:11px;color:var(--muted)}
+.notice{background:#fff8e9;border:1px solid #f1dfb5;color:#674a13;padding:12px;border-radius:11px;font-size:13px}
+footer{text-align:center;color:var(--muted);font-size:11px;padding:24px}
+@media(max-width:850px){.grid.kpis{grid-template-columns:repeat(2,1fr)}.grid.two,.question-layout{grid-template-columns:1fr}.grid.three{grid-template-columns:repeat(2,1fr)}.subject-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){header h1{font-size:20px}.grid.three,.subject-grid{grid-template-columns:1fr}.barrow{grid-template-columns:95px 1fr 35px}.heatmap{grid-template-columns:repeat(10,1fr)}.card{padding:14px}}
 </style>
 </head>
 <body>
 <header>
-  <div class="eyebrow">UPSC Civil Services · Prelims 2027 preparation</div>
-  <h1>PRELIMS28 — History Practice</h1>
-  <p>One question at a time · Instant checking · Learn through every attempt</p>
+ <div class="brand"><div class="logo">P</div><div><div class="eyebrow">UPSC Civil Services · Prelims 2027</div><h1>PRELIMS28</h1><p>Your personalised preparation workspace</p></div></div>
+ <div class="header-right" id="todayLabel"></div>
 </header>
 <main>
-  <div class="topbar">
-    <span class="pill" id="setLabel">History · Practice Set 01</span>
-    <div class="progress" aria-label="Progress"><span id="progressFill"></span></div>
-    <span class="small" id="progressText">Question 1 of 10</span>
+ <nav class="nav" aria-label="Main navigation">
+  <button class="active" data-page="dashboard">Dashboard</button><button data-page="practice">Practice</button><button data-page="revision">Smart revision</button><button data-page="flashcards">Flashcards</button><button data-page="analytics">Analytics</button><button data-page="settings">Personalisation</button>
+ </nav>
+
+ <section class="page active" id="page-dashboard">
+  <div class="row" style="margin-bottom:13px"><div><h2 style="margin:0">Your preparation at a glance</h2><div class="small">Your activity is saved in this browser on this device.</div></div><button class="btn primary" onclick="go('practice')">Start practising →</button></div>
+  <div class="grid kpis" id="kpis"></div>
+  <div class="grid two" style="margin-top:14px">
+   <div class="card"><div class="row"><h3>Accuracy growth</h3><span class="tag">Last 14 days</span></div><canvas id="growthChart" width="700" height="230"></canvas><div class="small">The graph uses your recorded practice sessions; it will fill as you practise.</div></div>
+   <div class="card"><h3>Strong & weak subjects</h3><div id="subjectStrength" class="barlist"></div></div>
   </div>
-  <div class="layout">
-    <section class="card" aria-live="polite">
-      <div class="meta"><span class="tag" id="topic">Ancient India</span><span class="tag" id="difficulty">Moderate</span><span class="small" id="qnum">Q1</span></div>
-      <h2 id="question"></h2>
-      <ol class="statements" id="statements"></ol>
-      <p><strong id="askline">Which of the statements given above are correct?</strong></p>
-      <div class="options" id="options"></div>
-      <div id="feedback" class="feedback hidden"></div>
-      <div id="explanation" class="feedback hidden"></div>
-      <div class="assess">
-        <h3>Your self-assessment</h3>
-        <div class="field"><label>How confident were you?</label><div class="choices" id="confidence">
-          <label><input type="radio" name="confidence" value="High">High</label>
-          <label><input type="radio" name="confidence" value="Medium" checked>Medium</label>
-          <label><input type="radio" name="confidence" value="Low">Low</label>
-        </div></div>
-        <div class="field"><label>How did you solve it?</label><div class="choices" id="method">
-          <label><input type="radio" name="method" value="Direct knowledge">Direct knowledge</label>
-          <label><input type="radio" name="method" value="Elimination">Elimination</label>
-          <label><input type="radio" name="method" value="Both" checked>Both</label>
-          <label><input type="radio" name="method" value="Guesswork">Guesswork</label>
-        </div></div>
-        <p class="small" id="savedStatus">Your answers and assessments are saved in this browser.</p>
-      </div>
-      <div class="navrow">
-        <button class="nav" id="prev">← Previous</button>
-        <button class="nav primary" id="next">Next →</button>
-      </div>
-    </section>
-    <aside class="sidecard">
-      <h3>Session dashboard</h3>
-      <div class="stats">
-        <div class="stat"><b id="attempted">0</b><span>Attempted</span></div>
-        <div class="stat"><b id="correct">0</b><span>Correct</span></div>
-        <div class="stat"><b id="wrong">0</b><span>Incorrect</span></div>
-        <div class="stat"><b id="accuracy">—</b><span>Accuracy</span></div>
-      </div>
-      <h3 style="margin-top:20px">Jump to question</h3>
-      <div class="jump" id="jump"></div>
-      <p class="small hide-mobile">Choose any question to revisit it. Your recorded answer remains visible.</p>
-      <button class="secondary reset" id="reset">Reset this practice set</button>
-    </aside>
+  <div class="grid two" style="margin-top:14px">
+   <div class="card"><h3>Consistency calendar</h3><div id="heatmap" class="heatmap"></div><div class="small" style="margin-top:8px">Daily activity intensity based on questions attempted.</div></div>
+   <div class="card"><h3>Today's focus</h3><div id="todayFocus"></div></div>
   </div>
-  <footer>Practice locally in your browser. Progress is stored on this device only.</footer>
+  <div class="card" style="margin-top:14px"><h3>Achievements</h3><div class="grid three" id="rewards"></div></div>
+ </section>
+
+ <section class="page" id="page-practice">
+  <div class="row" style="margin-bottom:13px"><div><h2 style="margin:0">Practice centre</h2><div class="small" id="practiceSub">Choose a subject and begin.</div></div><div class="row"><select id="practiceSubject" aria-label="Subject"></select><button class="btn" id="mixBtn">Mixed mode</button></div></div>
+  <div class="notice" id="bankNotice"></div>
+  <div class="question-layout" style="margin-top:13px">
+   <div class="card" id="questionCard">
+    <div class="qmeta"><span class="tag" id="qSubject">History</span><span class="tag" id="qTopic">Ancient India</span><span class="tag" id="qDifficulty">Moderate</span><span class="small" id="qCounter"></span></div>
+    <h2 class="question-title" id="qPrompt"></h2><ol class="statements" id="qStatements"></ol><strong id="qAsk"></strong>
+    <div class="options" id="qOptions"></div><div id="qFeedback"></div>
+    <div class="field"><label>Confidence</label><div class="choices"><label><input type="radio" name="confidence" value="High"> High</label><label><input type="radio" name="confidence" value="Medium" checked> Medium</label><label><input type="radio" name="confidence" value="Low"> Low</label></div></div>
+    <div class="field"><label>Solving method</label><div class="choices"><label><input type="radio" name="method" value="Direct knowledge"> Direct</label><label><input type="radio" name="method" value="Elimination"> Elimination</label><label><input type="radio" name="method" value="Both" checked> Both</label><label><input type="radio" name="method" value="Guesswork"> Guesswork</label></div></div>
+    <div class="row" style="margin-top:16px"><div class="row"><button class="btn smallbtn" id="bookmarkBtn">☆ Save</button><button class="btn smallbtn" id="skipBtn">Skip for revision</button></div><div class="row"><button class="btn" id="prevBtn">← Previous</button><button class="btn primary" id="nextBtn">Next →</button></div></div>
+   </div>
+   <aside class="card"><h3>Set progress</h3><div class="grid kpis" style="grid-template-columns:1fr 1fr" id="practiceStats"></div><h3 style="margin-top:18px">Question navigator</h3><div id="questionNav" class="choices"></div><p class="small">Incorrect, skipped, saved and low-confidence questions are added to your revision tools.</p></aside>
+  </div>
+ </section>
+
+ <section class="page" id="page-revision">
+  <div class="row" style="margin-bottom:13px"><div><h2 style="margin:0">Smart revision centre</h2><div class="small">Your revision queue is built from your own attempts.</div></div><button class="btn primary" onclick="go('flashcards')">Review flashcards →</button></div>
+  <div class="grid kpis" id="revisionKpis"></div>
+  <div class="grid two" style="margin-top:14px"><div class="card"><h3>Priority revision queue</h3><div id="revisionList" class="list"></div></div><div class="card"><h3>Weak topics</h3><div id="weakTopics" class="list"></div></div></div>
+  <div class="notice" style="margin-top:14px">Revision priority: incorrect answers, skipped questions, low-confidence answers and topics with low accuracy. Reattempt a question after reviewing its explanation to update your performance.</div>
+ </section>
+
+ <section class="page" id="page-flashcards">
+  <div class="row" style="margin-bottom:13px"><div><h2 style="margin:0">Flashcard centre</h2><div class="small">Cards are created from saved, incorrect, skipped and weak-topic questions.</div></div><select id="flashFilter"><option value="all">All review cards</option><option value="wrong">Incorrect</option><option value="skipped">Skipped</option><option value="saved">Saved</option><option value="weak">Weak topics</option></select></div>
+  <div class="card"><div class="row"><span class="tag" id="flashCount">0 cards</span><span class="small" id="flashPosition"></span></div><div class="flashcard" id="flashcard" role="button" tabindex="0" aria-label="Tap to reveal flashcard"><div><div class="face" id="flashFront">No flashcards yet</div><div class="hint" id="flashHint">Answer a question, save it or skip it to build your deck.</div></div></div><div class="row" style="margin-top:13px"><button class="btn" id="flashPrev">← Previous</button><div class="row"><button class="btn" id="flashMiss">Need revision</button><button class="btn primary" id="flashKnow">I know this</button></div><button class="btn" id="flashNext">Next →</button></div></div>
+ </section>
+
+ <section class="page" id="page-analytics">
+  <h2>Performance analytics</h2><div class="grid kpis" id="analyticsKpis"></div>
+  <div class="grid two" style="margin-top:14px"><div class="card"><h3>Subject-wise accuracy</h3><div id="analyticsSubjects" class="barlist"></div></div><div class="card"><h3>Topic-wise performance</h3><div id="topicPerformance" class="list"></div></div></div>
+  <div class="grid two" style="margin-top:14px"><div class="card"><h3>Confidence vs outcome</h3><div id="confidenceAnalysis" class="list"></div></div><div class="card"><h3>Solving method</h3><div id="methodAnalysis" class="list"></div></div></div>
+ </section>
+
+ <section class="page" id="page-settings">
+  <h2>Personalisation</h2><p class="muted">Choose the papers, subjects and practice style you want. Your choices are saved on this device.</p>
+  <div class="grid two">
+   <div class="card"><h3>Examination coverage</h3><div class="field"><label><input type="checkbox" id="paperGS" checked> General Studies Paper I</label><label><input type="checkbox" id="paperCSAT"> CSAT Paper II</label></div><h3 style="margin-top:18px">Subjects</h3><div class="checkgrid" id="subjectChecks"></div></div>
+   <div class="card"><h3>Question sources</h3><div class="checkgrid" id="sourceChecks"></div><div class="field"><label>Difficulty</label><select id="difficulty"><option>All levels</option><option>Beginner</option><option>Moderate</option><option>Advanced</option></select></div><div class="field"><label>Questions per session</label><select id="qCount"><option>10</option><option>25</option><option>50</option><option>100</option><option>Custom</option></select></div><div class="field"><label>Practice mode</label><select id="practiceMode"><option>Topic-wise</option><option>Subject-wise</option><option>Mixed</option></select></div><div class="field"><label>Language</label><select id="language"><option>English</option><option>Hindi</option></select></div></div>
+  </div>
+  <div class="grid two" style="margin-top:14px">
+   <div class="card"><h3>Practice behaviour</h3><div class="field"><label><input type="checkbox" id="timed"> Enable timed practice</label></div><div class="field"><label><input type="checkbox" id="immediate" checked> Show explanations immediately after an incorrect answer</label></div><div class="field"><label>Current-affairs window</label><select id="caWindow"><option>3 months</option><option selected>6 months</option><option>12 months</option><option>Custom</option></select></div><button class="btn primary" id="saveSettings">Save preferences</button><span class="small" id="settingsSaved" style="margin-left:10px"></span></div>
+   <div class="card"><h3>Data and privacy</h3><p class="small">This standalone version stores your progress locally in this browser. It does not create accounts or sync data between devices.</p><button class="btn" id="exportData">Export my progress</button> <button class="btn danger" id="clearData">Reset all local progress</button><p class="small">Export a backup before resetting. Reset cannot be undone.</p></div>
+  </div>
+ </section>
+ <footer>PRELIMS28 · Personalised UPSC Prelims practice · Local progress storage</footer>
 </main>
 <script>
-const questions = [
+const historyQuestions = [
 {topic:"Ancient India",difficulty:"Moderate",prompt:"With reference to the Indus Valley Civilisation, consider the following statements:",statements:["The Great Bath was discovered at Mohenjo-daro.","Evidence of a ploughed field was found at Kalibangan.","Iron tools were commonly used by the Harappans."],options:["1 and 2 only","1 and 3 only","2 and 3 only","1, 2 and 3"],answer:0,why:"Tests archaeological sites and the distinction between Bronze Age and Iron Age technology. This is a foundational static theme frequently useful for statement-based elimination.",explain:["Statement 1 is correct: the Great Bath was found at Mohenjo-daro.","Statement 2 is correct: Kalibangan provides evidence of a ploughed field.","Statement 3 is incorrect: Harappan civilisation is associated with Bronze Age technology; iron was not commonly used."],resource:"NCERT Class VI, Our Pasts-I, Chapter 3 — In the Earliest Cities; R.S. Sharma, India's Ancient Past, Harappan Civilisation.",date:"Static textbook source; publication month/year not applicable."},
 {topic:"Ancient India",difficulty:"Moderate",prompt:"With reference to the Mauryan administration, consider the following statements:",statements:["The Arthashastra is traditionally attributed to Kautilya.","Ashoka appointed officials known as Dhamma Mahamatras.","The Mauryan Empire had no system of provincial administration.","Megasthenes visited the court of Chandragupta Maurya."],options:["1 and 2 only","1, 2 and 4 only","2, 3 and 4 only","1, 2, 3 and 4"],answer:1,why:"Connects political institutions, Ashokan inscriptions and foreign accounts. It tests whether you can identify an absolute statement such as 'no system'.",explain:["Statement 1 is correct: the Arthashastra is traditionally associated with Kautilya.","Statement 2 is correct: Ashoka appointed Dhamma Mahamatras; they are mentioned in his Fifth Major Rock Edict.","Statement 3 is incorrect: the Mauryan Empire had provincial administrative centres, including Taxila, Ujjain, Tosali and Suvarnagiri.","Statement 4 is correct: Megasthenes was associated with the court of Chandragupta Maurya."],resource:"NCERT Class XII, Themes in Indian History, Part I — Kings, Farmers and Towns; NCERT Class VI, Our Pasts-I — Ashoka, the Emperor Who Gave Up War; R.S. Sharma, India's Ancient Past.",date:"Static textbook source; publication month/year not applicable."},
 {topic:"Ancient India",difficulty:"Easy–Moderate",prompt:"With reference to early Buddhism, consider the following statements:",statements:["The First Buddhist Council is traditionally associated with Rajagriha.","The Second Buddhist Council is traditionally associated with Vaishali.","The Third Buddhist Council is traditionally associated with Kanishka."],options:["1 and 2 only","1 and 3 only","2 and 3 only","1, 2 and 3"],answer:0,why:"Councils and their associated rulers/locations are common factual areas for chronology and matching questions.",explain:["Statements 1 and 2 are correct in the traditional account.","Statement 3 is incorrect: the Third Council is traditionally associated with Ashoka. Kanishka is associated with the Fourth Council in the northern Buddhist tradition."],resource:"NCERT Class XII, Themes in Indian History, Part I; standard Ancient India reference texts.",date:"Static textbook source; publication month/year not applicable."},
@@ -99,50 +115,77 @@ const questions = [
 {topic:"Freedom Movement",difficulty:"Moderate",prompt:"Consider the following pairs of organisations and associated personalities:",statements:["Indian Association — Surendranath Banerjea and Ananda Mohan Bose.","Servants of India Society — Gopal Krishna Gokhale.","East India Association — Dadabhai Naoroji.","Home Rule League movement — Annie Besant and Bal Gangadhar Tilak."],options:["1 and 2 only","1, 2 and 3 only","2, 3 and 4 only","1, 2, 3 and 4"],answer:3,why:"Organisation-founder matching is a standard Prelims format. The question includes two leaders in the Home Rule movement to test completeness.",explain:["All four pairs are correctly matched. The Indian Association was founded in 1876 by Surendranath Banerjea and Ananda Mohan Bose; Gokhale founded the Servants of India Society in 1905; Dadabhai Naoroji founded the East India Association in 1866; Tilak and Annie Besant led separate Home Rule Leagues."],resource:"NCERT Class VIII, Our Pasts-III; Bipan Chandra, India's Struggle for Independence.",date:"Static textbook source; publication month/year not applicable."},
 {topic:"Freedom Movement",difficulty:"Moderate",prompt:"Arrange the following events in chronological order:",statements:["Champaran Satyagraha","Ahmedabad Mill Strike","Kheda Satyagraha","Non-Cooperation Movement"],options:["1–2–3–4","2–1–3–4","1–3–2–4","3–2–1–4"],answer:0,why:"Chronology of Gandhi's early mass movements is foundational to understanding the evolution of the national movement.",explain:["The correct order is Champaran (1917), Ahmedabad (1918), Kheda (1918), and Non-Cooperation (1920). Ahmedabad preceded Kheda."],resource:"NCERT Class VIII, Our Pasts-III; NCERT Class XII, Themes in Indian History, Part III; Bipan Chandra, India's Struggle for Independence.",date:"Static textbook source; publication month/year not applicable."}
 ];
-const KEY="prelims28_history_set01_v1";
-let current=0, state={};
-try{state=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){state={}}
-const $=id=>document.getElementById(id);
-function save(){localStorage.setItem(KEY,JSON.stringify(state));}
-function getRec(i){return state[i]||{}}
-function render(){
- const q=questions[current],r=getRec(current);
- $("topic").textContent=q.topic;$("difficulty").textContent=q.difficulty;$("qnum").textContent="Q"+(current+1);
- $("question").textContent=q.prompt;$("statements").innerHTML=q.statements.map(x=>"<li>"+x+"</li>").join("");
- $("askline").textContent=q.options.length===4?"Which of the statements given above are correct?":"Select the correct option.";
- $("options").innerHTML="";
- q.options.forEach((o,j)=>{let b=document.createElement("button");b.className="option";b.type="button";b.innerHTML='<span class="letter">'+String.fromCharCode(65+j)+'.</span><span>'+o+'</span>';
- if(r.answer!==undefined){b.disabled=true;if(j===q.answer)b.classList.add("correct");if(j===r.answer&&r.answer!==q.answer)b.classList.add("wrong")}
- b.addEventListener("click",()=>choose(j));$("options").appendChild(b)});
- $("feedback").className="feedback hidden";$("explanation").className="feedback hidden";
- if(r.answer!==undefined){
-  $("feedback").className="feedback "+(r.answer===q.answer?"good":"bad");
-  $("feedback").innerHTML=r.answer===q.answer?'<h3>✓ Correct answer</h3><p>Well done. Would you like to read the explanation?</p><button class="explainbtn" id="showExplain">Show explanation</button>':'<h3>✕ Incorrect answer</h3><p><strong>Correct answer: '+String.fromCharCode(65+q.answer)+'. '+q.options[q.answer]+'</strong></p><p>Your selected option is marked red; the correct option is marked green.</p>';
-  $("feedback").querySelector("#showExplain")?.addEventListener("click",()=>showExplanation());
-  if(r.revealed)showExplanation();
- }
- document.querySelectorAll('input[name="confidence"]').forEach(x=>x.checked=x.value===(r.confidence||"Medium"));
- document.querySelectorAll('input[name="method"]').forEach(x=>x.checked=x.value===(r.method||"Both"));
- document.querySelectorAll('input[name="confidence"],input[name="method"]').forEach(x=>x.onchange=saveAssessment);
- $("prev").disabled=current===0;$("next").disabled=current===questions.length-1;
- $("next").textContent=current===questions.length-1?"End of set":"Next →";
- $("progressFill").style.width=((current+1)/questions.length*100)+"%";
- $("progressText").textContent="Question "+(current+1)+" of "+questions.length;
- $("jump").innerHTML=questions.map((_,i)=>{let rec=getRec(i);return '<button class="'+(i===current?'current ':'')+(rec.answer!==undefined?'done':'')+'" data-i="'+i+'">'+(i+1)+'</button>'}).join("");
- $("jump").querySelectorAll("button").forEach(b=>b.onclick=()=>{current=+b.dataset.i;render()});
- updateStats();
+const subjects=["History","Art & Culture","Polity","Economy","Geography","Environment & Ecology","Science & Technology","Agriculture","International Relations","Current Affairs","CSAT"];
+const sources=["UPSC PYQs","New practice questions","Current affairs","Static concepts","Mixed questions"];
+const KEY="prelims28_advanced_v1";
+const defaults={papers:{gs:true,csat:false},subjects:["History","Art & Culture","Polity","Economy","Geography","Environment & Ecology","Science & Technology","Agriculture","International Relations","Current Affairs"],sources:["UPSC PYQs","New practice questions","Current affairs","Static concepts"],difficulty:"All levels",qCount:"10",practiceMode:"Subject-wise",language:"English",timed:false,immediate:true,caWindow:"6 months"};
+let db=loadDB(),qIndex=0,flashIndex=0,flashRevealed=false,mixed=false;
+function loadDB(){try{let current=JSON.parse(localStorage.getItem(KEY));if(current)return current;let legacy=JSON.parse(localStorage.getItem("prelims28_history_set01_v1")||"{}"),records={};Object.keys(legacy).forEach(k=>{if(/^\\d+$/.test(k))records["H"+(Number(k)+1)]={...legacy[k],date:legacy[k].date||today()}});return {records,settings:defaults,activity:{},flashRatings:{}}}catch(e){return {records:{},settings:defaults,activity:{},flashRatings:{}}}}
+function saveDB(){localStorage.setItem(KEY,JSON.stringify(db))}
+function allQuestions(){return historyQuestions.map((q,i)=>({...q,id:"H"+(i+1),subject:"History"}))}
+function getQuestions(){let list=allQuestions();let chosen=db.settings.subjects||["History"];list=list.filter(q=>chosen.includes(q.subject));if(!mixed&&document.getElementById("practiceSubject")?.value)list=list.filter(q=>q.subject===document.getElementById("practiceSubject").value);return list}
+function rec(q){return db.records[q.id]||{}}
+function setRec(q,r){db.records[q.id]=r;saveDB()}
+function today(){return new Date().toISOString().slice(0,10)}
+function dayKey(d){return d.toISOString().slice(0,10)}
+function attempted(){return allQuestions().filter(q=>rec(q).answer!==undefined)}
+function correctCount(){return attempted().filter(q=>rec(q).answer===q.answer).length}
+function accuracy(){return attempted().length?Math.round(correctCount()/attempted().length*100):0}
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function go(page){document.querySelectorAll(".page").forEach(x=>x.classList.toggle("active",x.id==="page-"+page));document.querySelectorAll(".nav button").forEach(x=>x.classList.toggle("active",x.dataset.page===page));if(page==="dashboard")renderDashboard();if(page==="revision")renderRevision();if(page==="flashcards")renderFlashcards();if(page==="analytics")renderAnalytics();if(page==="practice")renderQuestion()}
+document.querySelectorAll(".nav button").forEach(b=>b.addEventListener("click",()=>go(b.dataset.page)));
+function kpi(label,value,note=""){return `<div class="card"><div class="kpi-label">${label}</div><div class="kpi-value">${value}</div><div class="kpi-note">${note}</div></div>`}
+function getStreak(){let n=0,d=new Date();if(!db.activity[dayKey(d)])d.setDate(d.getDate()-1);while(db.activity[dayKey(d)]){n++;d.setDate(d.getDate()-1)}return n}
+function renderDashboard(){
+ document.getElementById("kpis").innerHTML=kpi("Questions attempted",attempted().length,"Recorded answers")+kpi("Overall accuracy",attempted().length?accuracy()+"%":"—","Across available questions")+kpi("Current streak",getStreak()+" days","Practise regularly")+kpi("Revision queue",revisionItems().length,"Questions to revisit");
+ drawGrowth();renderHeatmap();
+ const subj=subjects.filter(s=>s!=="CSAT").map(s=>{let qs=allQuestions().filter(q=>q.subject===s&&rec(q).answer!==undefined),a=qs.length?Math.round(qs.filter(q=>rec(q).answer===q.answer).length/qs.length*100):null;return {s,a,n:qs.length}}).filter(x=>x.n);
+ document.getElementById("subjectStrength").innerHTML=subj.length?subj.map(x=>`<div><div class="row"><strong>${esc(x.s)}</strong><span class="small">${x.a}% · ${x.n} attempts</span></div><div class="progress"><span style="width:${x.a}%"></span></div></div>`).join(""):'<div class="empty">Subject analysis will appear after you attempt questions from its question bank.</div>';
+ let rev=revisionItems().slice(0,3);document.getElementById("todayFocus").innerHTML=rev.length?rev.map(q=>`<div class="listitem"><div><strong>${esc(q.topic)}</strong><div class="small">${esc(q.subject)} · ${q.reason}</div></div><button class="btn smallbtn" onclick="go('revision')">Review</button></div>`).join(""):'<div class="empty">No priority revisions yet. Attempt questions to personalise your plan.</div>';
+ let badges=[["🔥","First steps",attempted().length>=1,"Attempt your first question"],["🎯","Accuracy builder",attempted().length>=10&&accuracy()>=70,"10 attempts and 70% accuracy"],["📚","Revision learner",revisionItems().length>=5,"Build a revision queue"],["⚡","3-day streak",getStreak()>=3,"Practise 3 days in a row"],["🏅","Consistency",getStreak()>=7,"Practise 7 days in a row"],["🌟","100 attempts",attempted().length>=100,"Attempt 100 questions"]];
+ document.getElementById("rewards").innerHTML=badges.map(b=>`<div class="badgebox"><div class="emoji">${b[0]}</div><strong>${b[1]}</strong><span>${b[2]?"Unlocked":b[3]}</span></div>`).join("");
 }
-function choose(j){let r=getRec(current);r.answer=j;r.revealed=j!==questions[current].answer;state[current]=r;save();render();if(r.answer!==questions[current].answer)showExplanation();}
-function showExplanation(){let q=questions[current],r=getRec(current);r.revealed=true;state[current]=r;save();$("explanation").className="feedback";$("explanation").innerHTML='<h3>Explanation</h3>'+q.explain.map((x,i)=>'<p>'+x+'</p>').join('')+'<div class="why"><p><strong>Why this question?</strong></p><p>'+q.why+'</p><p><strong>Resource:</strong> '+q.resource+'</p><p><strong>Month & year:</strong> '+q.date+'</p></div>';}
-function saveAssessment(){let r=getRec(current);r.confidence=document.querySelector('input[name="confidence"]:checked').value;r.method=document.querySelector('input[name="method"]:checked').value;state[current]=r;save();$("savedStatus").textContent="Assessment saved in this browser."}
-function updateStats(){let vals=Object.values(state).filter(x=>x.answer!==undefined),c=vals.filter(x=>x.answer===questions[Object.keys(state).find(k=>state[k]===x)]?.answer).length;
- // Calculate robustly by indexed records.
- let correct=questions.reduce((n,q,i)=>n+(state[i]?.answer===q.answer?1:0),0),wrong=vals.length-correct;
- $("attempted").textContent=vals.length;$("correct").textContent=correct;$("wrong").textContent=wrong;$("accuracy").textContent=vals.length?Math.round(correct/vals.length*100)+"%":"—";
+function drawGrowth(){let c=document.getElementById("growthChart"),ctx=c.getContext("2d"),w=c.width,h=c.height;ctx.clearRect(0,0,w,h);ctx.strokeStyle="#e8edf4";ctx.lineWidth=1;for(let i=0;i<5;i++){let y=15+i*(h-40)/4;ctx.beginPath();ctx.moveTo(35,y);ctx.lineTo(w-10,y);ctx.stroke();ctx.fillStyle="#738096";ctx.font="11px sans-serif";ctx.fillText((100-i*25)+"%",2,y+4)}let pts=[];for(let i=13;i>=0;i--){let d=new Date();d.setDate(d.getDate()-i);let k=dayKey(d),ids=Object.keys(db.records).filter(id=>db.records[id].date===k&&db.records[id].answer!==undefined),qs=allQuestions().filter(q=>ids.includes(q.id));let a=qs.length?qs.filter(q=>db.records[q.id].answer===q.answer).length/qs.length*100:null;pts.push(a)}ctx.strokeStyle="#285ca8";ctx.lineWidth=3;ctx.beginPath();let started=false;pts.forEach((v,i)=>{if(v===null)return;let x=35+i*(w-50)/13,y=15+(100-v)*(h-40)/100;if(!started){ctx.moveTo(x,y);started=true}else ctx.lineTo(x,y)});ctx.stroke();pts.forEach((v,i)=>{if(v===null)return;let x=35+i*(w-50)/13,y=15+(100-v)*(h-40)/100;ctx.fillStyle="#285ca8";ctx.beginPath();ctx.arc(x,y,4,0,Math.PI*2);ctx.fill()})}
+function renderHeatmap(){let el=document.getElementById("heatmap"),arr=[];for(let i=83;i>=0;i--){let d=new Date();d.setDate(d.getDate()-i);let n=db.activity[dayKey(d)]||0,v=n===0?0:n<3?1:n<6?2:n<10?3:4;arr.push(`<div class="heat" data-v="${v}" title="${dayKey(d)}: ${n} questions"></div>`)}el.innerHTML=arr.join("")}
+function revisionItems(){return allQuestions().filter(q=>{let r=rec(q);return r.answer!==undefined&&r.answer!==q.answer||r.skipped||r.bookmarked||r.confidence==="Low"||(r.answer!==undefined&&r.answer===q.answer&&r.confidence==="Medium"&&r.method==="Guesswork")}).map(q=>{let r=rec(q),reason=r.answer!==undefined&&r.answer!==q.answer?"Incorrect":r.skipped?"Skipped":r.bookmarked?"Saved":r.confidence==="Low"?"Low confidence":"Recheck";return {...q,reason}})}
+function renderRevision(){let items=revisionItems();document.getElementById("revisionKpis").innerHTML=kpi("Priority questions",items.length,"Saved for revision")+kpi("Incorrect",items.filter(q=>rec(q).answer!==undefined&&rec(q).answer!==q.answer).length,"Relearn concepts")+kpi("Skipped",items.filter(q=>rec(q).skipped).length,"Attempt later")+kpi("Saved",items.filter(q=>rec(q).bookmarked).length,"Bookmarked");
+ document.getElementById("revisionList").innerHTML=items.length?items.map(q=>`<div class="listitem"><div><strong>${esc(q.topic)}</strong><div class="small">${esc(q.subject)} · ${q.reason}</div></div><button class="btn smallbtn" onclick="openQuestion('${q.id}')">Review</button></div>`).join(""):'<div class="empty">Your revision queue is empty. Incorrect, skipped, saved and low-confidence questions will appear here.</div>';
+ let topics=[...new Set(items.map(q=>q.topic))];document.getElementById("weakTopics").innerHTML=topics.length?topics.map(t=>`<div class="listitem"><div><strong>${esc(t)}</strong><div class="small">${items.filter(q=>q.topic===t).length} question(s) to revisit</div></div><span class="tag amber">Revise</span></div>`).join(""):'<div class="empty">Weak topics will be identified as you practise.</div>'}
+function openQuestion(id){let qs=getQuestions();let i=qs.findIndex(q=>q.id===id);if(i<0){mixed=true;document.getElementById("practiceSubject").value="History";qs=getQuestions();i=qs.findIndex(q=>q.id===id)}qIndex=Math.max(0,i);go("practice")}
+let currentList=[];
+function renderQuestion(){currentList=getQuestions();let q=currentList[qIndex];if(!q){document.getElementById("questionCard").innerHTML='<div class="empty">No question bank is currently loaded for this selection. The current upload contains 10 History questions. Add verified subject question banks to enable practice in other subjects.</div>';document.getElementById("bankNotice").textContent="Available question bank: 10 History questions. Other subject modules are ready for question-bank expansion.";return}
+ document.getElementById("bankNotice").textContent="Question bank currently loaded: History (10 questions). Other subjects can be selected in Personalisation, but their practice will begin when verified questions are added.";
+ let r=rec(q);document.getElementById("qSubject").textContent=q.subject;document.getElementById("qTopic").textContent=q.topic;document.getElementById("qDifficulty").textContent=q.difficulty;document.getElementById("qCounter").textContent=`Question ${qIndex+1} of ${currentList.length}`;document.getElementById("qPrompt").textContent=q.prompt;document.getElementById("qStatements").innerHTML=q.statements.map(x=>`<li>${esc(x)}</li>`).join("");document.getElementById("qAsk").textContent="Which of the statements given above are correct?";
+ let opts=document.getElementById("qOptions");opts.innerHTML="";q.options.forEach((o,i)=>{let b=document.createElement("button");b.className="option";b.innerHTML=`<span class="letter">${"ABCD"[i]}.</span><span>${esc(o)}</span>`;if(r.answer!==undefined){b.disabled=true;if(i===q.answer)b.classList.add("correct");if(i===r.answer&&i!==q.answer)b.classList.add("wrong")}b.onclick=()=>answerQuestion(q,i);opts.appendChild(b)});
+ let fb=document.getElementById("qFeedback");fb.innerHTML="";if(r.answer!==undefined){let good=r.answer===q.answer;fb.innerHTML=`<div class="feedback ${good?"good":"bad"}"><strong>${good?"Correct answer":"Incorrect answer"} · Correct option: ${"ABCD"[q.answer]}</strong><p>${good?"Would you like to read the explanation?":"The correct answer is highlighted in green."}</p><button class="btn smallbtn" onclick="showExplain('${q.id}')"> ${r.revealed?"Explanation shown":"Show explanation"} </button><div id="explainText">${r.revealed?explanationHTML(q):""}</div></div>`}
+ document.querySelectorAll('input[name="confidence"]').forEach(x=>{x.checked=x.value===(r.confidence||"Medium");x.onchange=()=>updateAssessment(q,"confidence",x.value)});document.querySelectorAll('input[name="method"]').forEach(x=>{x.checked=x.value===(r.method||"Both");x.onchange=()=>updateAssessment(q,"method",x.value)});
+ document.getElementById("bookmarkBtn").textContent=r.bookmarked?"★ Saved":"☆ Save";document.getElementById("bookmarkBtn").onclick=()=>{let z=rec(q);z.bookmarked=!z.bookmarked;setRec(q,z);renderQuestion()};
+ document.getElementById("skipBtn").onclick=()=>{let z=rec(q);z.skipped=true;z.date=today();setRec(q,z);nextQuestion()};
+ document.getElementById("prevBtn").disabled=qIndex===0;document.getElementById("nextBtn").disabled=qIndex>=currentList.length-1;document.getElementById("prevBtn").onclick=()=>{qIndex=Math.max(0,qIndex-1);renderQuestion()};document.getElementById("nextBtn").onclick=nextQuestion;
+ document.getElementById("practiceStats").innerHTML=kpi("Attempted",attempted().length)+kpi("Accuracy",attempted().length?accuracy()+"%":"—");document.getElementById("questionNav").innerHTML=currentList.map((x,i)=>`<button class="btn smallbtn" style="${i===qIndex?"background:#285ca8;color:white":rec(x).answer!==undefined?"background:#eaf7ef":""}" onclick="qIndex=${i};renderQuestion()">${i+1}</button>`).join("");
 }
-$("prev").onclick=()=>{if(current>0){current--;render()}};
-$("next").onclick=()=>{if(current<questions.length-1){current++;render()}};
-$("reset").onclick=()=>{if(confirm("Clear all answers and assessments for this practice set?")){state={};save();current=0;render()}};
-render();
+function answerQuestion(q,i){let r=rec(q);if(r.answer!==undefined)return;r.answer=i;r.date=today();r.skipped=false;setRec(q,r);db.activity[today()]=(db.activity[today()]||0)+1;saveDB();renderQuestion();if(i!==q.answer&&db.settings.immediate)showExplain(q.id);renderDashboard()}
+function updateAssessment(q,key,value){let r=rec(q);r[key]=value;setRec(q,r)}
+function explanationHTML(q){return `<h4>Explanation</h4>${q.explain.map(x=>`<p>${esc(x)}</p>`).join("")}<p><strong>Why this question?</strong> ${esc(q.why)}</p><p><strong>Resource:</strong> ${esc(q.resource)}</p><p><strong>Month/year:</strong> ${esc(q.date)}</p>`}
+function showExplain(id){let q=allQuestions().find(x=>x.id===id);if(!q)return;let r=rec(q);r.revealed=true;setRec(q,r);let el=document.getElementById("explainText");if(el)el.innerHTML=explanationHTML(q)}
+function nextQuestion(){if(qIndex<currentList.length-1){qIndex++;renderQuestion()}}
+function makeFlashcards(){let filter=document.getElementById("flashFilter")?.value||"all";return allQuestions().filter(q=>{let r=rec(q);if(filter==="wrong")return r.answer!==undefined&&r.answer!==q.answer;if(filter==="skipped")return r.skipped;if(filter==="saved")return r.bookmarked;if(filter==="weak")return r.answer!==undefined&&r.answer!==q.answer||r.confidence==="Low";return r.bookmarked||r.skipped||r.answer!==undefined&&r.answer!==q.answer||r.confidence==="Low"})}
+function renderFlashcards(){let cards=makeFlashcards();if(flashIndex>=cards.length)flashIndex=Math.max(0,cards.length-1);document.getElementById("flashCount").textContent=cards.length+" cards";document.getElementById("flashPosition").textContent=cards.length?`${flashIndex+1} / ${cards.length}`:"";let q=cards[flashIndex];let front=document.getElementById("flashFront"),hint=document.getElementById("flashHint");if(!q){front.textContent="No flashcards yet";hint.textContent="Save, skip or answer questions to create review cards.";document.getElementById("flashcard").onclick=null;return}front.textContent=flashRevealed?(q.explain?.[0]||q.options[q.answer??q.answer]):q.prompt;hint.textContent=flashRevealed?"Tap to see the question":"Tap card to reveal the answer";document.getElementById("flashcard").onclick=()=>{flashRevealed=!flashRevealed;renderFlashcards()};document.getElementById("flashPrev").onclick=()=>{flashIndex=Math.max(0,flashIndex-1);flashRevealed=false;renderFlashcards()};document.getElementById("flashNext").onclick=()=>{flashIndex=Math.min(cards.length-1,flashIndex+1);flashRevealed=false;renderFlashcards()};document.getElementById("flashKnow").onclick=()=>rateFlash(q,"known");document.getElementById("flashMiss").onclick=()=>rateFlash(q,"again")}
+function rateFlash(q,rating){db.flashRatings[q.id]=rating;saveDB();flashIndex=Math.min(makeFlashcards().length-1,flashIndex+1);flashRevealed=false;renderFlashcards()}
+document.getElementById("flashFilter").onchange=()=>{flashIndex=0;flashRevealed=false;renderFlashcards()};
+function renderAnalytics(){document.getElementById("analyticsKpis").innerHTML=kpi("Attempted",attempted().length)+kpi("Correct",correctCount())+kpi("Incorrect",attempted().length-correctCount())+kpi("Accuracy",attempted().length?accuracy()+"%":"—");
+ let bySub=subjects.map(s=>{let qs=allQuestions().filter(q=>q.subject===s&&rec(q).answer!==undefined);return {s,n:qs.length,a:qs.length?Math.round(qs.filter(q=>rec(q).answer===q.answer).length/qs.length*100):0}}).filter(x=>x.n);document.getElementById("analyticsSubjects").innerHTML=bySub.length?bySub.map(x=>`<div><div class="row"><strong>${esc(x.s)}</strong><span>${x.a}% · ${x.n}</span></div><div class="progress"><span style="width:${x.a}%"></span></div></div>`).join(""):'<div class="empty">No subject data yet.</div>';
+ let topics=[...new Set(allQuestions().map(q=>q.topic))].map(t=>{let qs=allQuestions().filter(q=>q.topic===t&&rec(q).answer!==undefined);return {t,n:qs.length,a:qs.length?Math.round(qs.filter(q=>rec(q).answer===q.answer).length/qs.length*100):0}}).filter(x=>x.n);document.getElementById("topicPerformance").innerHTML=topics.length?topics.map(x=>`<div class="listitem"><strong>${esc(x.t)}</strong><span class="tag ${x.a>=75?"green":x.a<60?"red":"amber"}">${x.a}% · ${x.n}</span></div>`).join(""):'<div class="empty">Topic analysis will appear after attempts.</div>';
+ let conf=["High","Medium","Low"].map(c=>{let qs=attempted().filter(q=>rec(q).confidence===c);return {c,n:qs.length,a:qs.length?Math.round(qs.filter(q=>rec(q).answer===q.answer).length/qs.length*100):0}});document.getElementById("confidenceAnalysis").innerHTML=conf.map(x=>`<div class="listitem"><strong>${x.c}</strong><span>${x.n?x.a+"% accuracy":"No data"} · ${x.n} attempts</span></div>`).join("");
+ let methods=["Direct knowledge","Elimination","Both","Guesswork"].map(c=>{let qs=attempted().filter(q=>rec(q).method===c);return {c,n:qs.length,a:qs.length?Math.round(qs.filter(q=>rec(q).answer===q.answer).length/qs.length*100):0}});document.getElementById("methodAnalysis").innerHTML=methods.map(x=>`<div class="listitem"><strong>${x.c}</strong><span>${x.n?x.a+"% accuracy":"No data"} · ${x.n}</span></div>`).join("")}
+function buildSettings(){document.getElementById("subjectChecks").innerHTML=subjects.map(s=>`<label class="check"><input type="checkbox" value="${esc(s)}" data-subject> ${esc(s)}</label>`).join("");document.getElementById("sourceChecks").innerHTML=sources.map(s=>`<label class="check"><input type="checkbox" value="${esc(s)}" data-source> ${esc(s)}</label>`).join("");let s=db.settings||defaults;document.getElementById("paperGS").checked=s.papers?.gs!==false;document.getElementById("paperCSAT").checked=!!s.papers?.csat;document.querySelectorAll("[data-subject]").forEach(x=>x.checked=(s.subjects||defaults.subjects).includes(x.value));document.querySelectorAll("[data-source]").forEach(x=>x.checked=(s.sources||defaults.sources).includes(x.value));["difficulty","qCount","practiceMode","language","caWindow"].forEach(k=>document.getElementById(k).value=s[k]||defaults[k]);document.getElementById("timed").checked=!!s.timed;document.getElementById("immediate").checked=s.immediate!==false;let sel=document.getElementById("practiceSubject");sel.innerHTML=subjects.filter(x=>x!=="CSAT").map(x=>`<option>${x}</option>`).join("");sel.value="History";sel.onchange=()=>{mixed=false;qIndex=0;renderQuestion()}}
+document.getElementById("saveSettings").onclick=()=>{db.settings={papers:{gs:document.getElementById("paperGS").checked,csat:document.getElementById("paperCSAT").checked},subjects:[...document.querySelectorAll("[data-subject]:checked")].map(x=>x.value),sources:[...document.querySelectorAll("[data-source]:checked")].map(x=>x.value),difficulty:document.getElementById("difficulty").value,qCount:document.getElementById("qCount").value,practiceMode:document.getElementById("practiceMode").value,language:document.getElementById("language").value,caWindow:document.getElementById("caWindow").value,timed:document.getElementById("timed").checked,immediate:document.getElementById("immediate").checked};saveDB();document.getElementById("settingsSaved").textContent="Preferences saved.";buildSettings();renderDashboard();renderQuestion()}
+document.getElementById("mixBtn").onclick=()=>{mixed=true;qIndex=0;renderQuestion();document.getElementById("practiceSub").textContent="Mixed practice across currently loaded question banks."}
+document.getElementById("exportData").onclick=()=>{let blob=new Blob([JSON.stringify(db,null,2)],{type:"application/json"}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="prelims28-progress-backup.json";a.click();URL.revokeObjectURL(a.href)}
+document.getElementById("clearData").onclick=()=>{if(confirm("Delete all PRELIMS28 progress and preferences stored in this browser? Export a backup first if needed.")){localStorage.removeItem(KEY);db=loadDB();buildSettings();renderDashboard();renderQuestion();renderRevision();renderFlashcards();renderAnalytics()}}
+document.getElementById("todayLabel").textContent=new Date().toLocaleDateString(undefined,{weekday:"short",day:"numeric",month:"short",year:"numeric"});
+function init(){buildSettings();renderDashboard();renderQuestion();renderRevision();renderFlashcards();renderAnalytics()}
+init();
 </script>
-</body></html>
+</body>
+</html>
