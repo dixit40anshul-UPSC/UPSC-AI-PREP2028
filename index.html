@@ -211,7 +211,22 @@ function renderQuestion(){currentList=getQuestions();let q=currentList[qIndex];i
  document.getElementById("bankNotice").textContent="Question bank currently loaded: History (10 questions). Other subjects can be selected in Personalisation, but their practice will begin when verified questions are added.";
  let r=rec(q);document.getElementById("qSubject").textContent=q.subject;document.getElementById("qTopic").textContent=q.topic;document.getElementById("qDifficulty").textContent=q.difficulty;document.getElementById("qCounter").textContent=`Question ${qIndex+1} of ${currentList.length}`;document.getElementById("qPrompt").textContent=q.prompt;document.getElementById("qStatements").innerHTML=q.statements.map(x=>`<li>${esc(x)}</li>`).join("");document.getElementById("qAsk").textContent="Which of the statements given above are correct?";
  let opts=document.getElementById("qOptions");opts.innerHTML="";q.options.forEach((o,i)=>{let b=document.createElement("button");b.className="option";b.innerHTML=`<span class="letter">${"ABCD"[i]}.</span><span>${esc(o)}</span>`;if(r.answer!==undefined){b.disabled=true;if(i===q.answer)b.classList.add("correct");if(i===r.answer&&i!==q.answer)b.classList.add("wrong")}b.onclick=()=>answerQuestion(q,i);opts.appendChild(b)});
- let fb=document.getElementById("qFeedback");fb.innerHTML="";if(r.answer!==undefined){let good=r.answer===q.answer;fb.innerHTML=`<div class="feedback ${good?"good":"bad"}"><strong>${good?"Correct answer":"Incorrect answer"} · Correct option: ${"ABCD"[q.answer]}</strong><p>${good?"Would you like to read the explanation?":"The correct answer is highlighted in green."}</p><button class="btn smallbtn" onclick="showExplain('${q.id}')"> ${r.revealed?"Explanation shown":"Show explanation"} </button><div id="explainText">${r.revealed?explanationHTML(q):""}</div></div>`}
+ let fb=document.getElementById("qFeedback");
+fb.innerHTML="";
+
+let hasVerifiedAnswer =
+  q.answer!==undefined &&
+  q.answer!==null &&
+  q.answer>=0;
+
+if(!hasVerifiedAnswer){
+  fb.innerHTML=
+    '<div class="feedback"><strong>Answer key pending verification</strong><p>This question is available for reading, but it will not be scored until its official answer key is verified.</p></div>';
+}
+else if(r.answer!==undefined){
+  let good=r.answer===q.answer;
+  fb.innerHTML=`<div class="feedback ${good?"good":"bad"}"><strong>${good?"Correct answer":"Incorrect answer"} · Correct option: ${"ABCD"[q.answer]}</strong><p>${good?"Would you like to read the explanation?":"The correct answer is highlighted in green."}</p><button class="btn smallbtn" onclick="showExplain('${q.id}')"> ${r.revealed?"Explanation shown":"Show explanation"} </button><div id="explainText">${r.revealed?explanationHTML(q):""}</div></div>`;
+}
  document.querySelectorAll('input[name="confidence"]').forEach(x=>{x.checked=x.value===(r.confidence||"Medium");x.onchange=()=>updateAssessment(q,"confidence",x.value)});document.querySelectorAll('input[name="method"]').forEach(x=>{x.checked=x.value===(r.method||"Both");x.onchange=()=>updateAssessment(q,"method",x.value)});
  document.getElementById("bookmarkBtn").textContent=r.bookmarked?"★ Saved":"☆ Save";document.getElementById("bookmarkBtn").onclick=()=>{let z=rec(q);z.bookmarked=!z.bookmarked;setRec(q,z);renderQuestion()};
  document.getElementById("skipBtn").onclick=()=>{let z=rec(q);z.skipped=true;z.date=today();setRec(q,z);nextQuestion()};
