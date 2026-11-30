@@ -122,7 +122,61 @@ const defaults={papers:{gs:true,csat:false},subjects:["History","Art & Culture",
 let db=loadDB(),qIndex=0,flashIndex=0,flashRevealed=false,mixed=false;
 function loadDB(){try{let current=JSON.parse(localStorage.getItem(KEY));if(current)return current;let legacy=JSON.parse(localStorage.getItem("prelims28_history_set01_v1")||"{}"),records={};Object.keys(legacy).forEach(k=>{if(/^\\d+$/.test(k))records["H"+(Number(k)+1)]={...legacy[k],date:legacy[k].date||today()}});return {records,settings:defaults,activity:{},flashRatings:{}}}catch(e){return {records:{},settings:defaults,activity:{},flashRatings:{}}}}
 function saveDB(){localStorage.setItem(KEY,JSON.stringify(db))}
-function allQuestions(){return historyQuestions.map((q,i)=>({...q,id:"H"+(i+1),subject:"History"}))}
+
+let pyqQuestions = [];
+
+async function loadPYQDatabase() {
+  try {
+    const response = await fetch("./data/pyq/gs1_questions.json");
+    if (!response.ok) {
+      throw new Error("PYQ database could not be loaded");
+    }
+
+    const data = await response.json();
+    pyqQuestions = Array.isArray(data.questions) ? data.questions : [];
+    console.log("PYQ questions loaded:", pyqQuestions.length);
+  } catch (error) {
+    console.error("PYQ loading error:", error);
+    pyqQuestions = [];
+  }
+}
+
+function allQuestions() {
+  const history = historyQuestions.map((q, i) => ({
+    ...q,
+    id: "H" + (i + 1),
+    subject: "History",
+    questionSource: "Practice"
+  }));
+
+  const pyqs = pyqQuestions.map(q => {
+    const lang = q.english || {};
+
+    return {
+      id: q.question_id,
+      subject: q.subject,
+      topic: q.topic,
+      difficulty: q.difficulty,
+      prompt: lang.question || "",
+      statements: lang.statements || [],
+      options: ["A", "B", "C", "D"].map(
+        key => lang.options?.[key] || ""
+      ),
+      answer: -1,
+      why: "Official answer key is pending verification.",
+      explain: [],
+      resource: q.source_url || "",
+      date: String(q.year),
+      questionSource: "UPSC PYQ",
+      questionYear: q.year,
+      verificationStatus: q.verification_status,
+      originalPYQ: q
+    };
+  });
+
+  return [...history, ...pyqs];
+}
+
 function getQuestions(){let list=allQuestions();let chosen=db.settings.subjects||["History"];list=list.filter(q=>chosen.includes(q.subject));if(!mixed&&document.getElementById("practiceSubject")?.value)list=list.filter(q=>q.subject===document.getElementById("practiceSubject").value);return list}
 function rec(q){return db.records[q.id]||{}}
 function setRec(q,r){db.records[q.id]=r;saveDB()}
