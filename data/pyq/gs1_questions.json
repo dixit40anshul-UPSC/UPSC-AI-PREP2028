@@ -94,6 +94,79 @@
           "D": "I, II और V"
         }
       },
+      
+{
+  "question_id": "UPSC-CSP-2025-GS1-A-Q003",
+  "year": 2025,
+  "paper": "GS1",
+  "question_number": 3,
+  "subject": "Polity",
+  "topic": "Government Organisations",
+  "subtopic": "Departments and Their Functions",
+  "question_type": "matching",
+  "difficulty": "unrated",
+  "english": {
+    "question": "With reference to the Government of India, consider the following information:",
+    "table": [
+      {
+        "organisation": "Directorate of Enforcement",
+        "function": "Enforcement of the Fugitive Economic Offenders Act, 2018",
+        "works_under": "Internal Security Division-I, Ministry of Home Affairs"
+      },
+      {
+        "organisation": "Directorate of Revenue Intelligence",
+        "function": "Enforces the Provisions of the Customs Act, 1962",
+        "works_under": "Department of Revenue, Ministry of Finance"
+      },
+      {
+        "organisation": "Directorate General of Systems and Data Management",
+        "function": "Carrying out big data analytics to assist tax officers for better policy and nabbing tax evaders",
+        "works_under": "Department of Revenue, Ministry of Finance"
+      }
+    ],
+    "question_suffix": "In how many of the above rows is the information correctly matched?",
+    "options": {
+      "A": "Only one",
+      "B": "Only two",
+      "C": "All the three",
+      "D": "None"
+    }
+  },
+  "hindi": {
+    "question": "भारत सरकार के संदर्भ में, निम्नलिखित सूचना पर विचार कीजिए:",
+    "table": [
+      {
+        "organisation": "प्रवर्तन निदेशालय",
+        "function": "भगोड़ा आर्थिक अपराधी अधिनियम, 2018 का प्रवर्तन",
+        "works_under": "आंतरिक सुरक्षा प्रभाग-I, गृह मंत्रालय"
+      },
+      {
+        "organisation": "राजस्व आसूचना निदेशालय",
+        "function": "सीमा-शुल्क अधिनियम, 1962 के उपबंधों को प्रवर्तित करना",
+        "works_under": "राजस्व विभाग, वित्त मंत्रालय"
+      },
+      {
+        "organisation": "प्रणाली एवं आंकड़ा प्रबंधन महानिदेशालय",
+        "function": "बेहतर नीति और कर-चोरों को पकड़ने में कर अधिकारियों की सहायता के लिए वृहत आंकड़ा (डेटा) विश्लेषण का उपयोग करना",
+        "works_under": "राजस्व विभाग, वित्त मंत्रालय"
+      }
+    ],
+    "question_suffix": "उपर्युक्त में से कितनी पंक्तियों में सूचना सही सुमेलित है?",
+    "options": {
+      "A": "केवल एक",
+      "B": "केवल दो",
+      "C": "सभी तीन",
+      "D": "किसी में नहीं"
+    }
+  },
+  "correct_answer": "",
+  "explanation_english": "",
+  "explanation_hindi": "",
+  "source_url": "",
+  "answer_key_reference": "",
+  "verification_status": "pending"
+}
+
       "correct_answer": "",
       "explanation_english": "",
       "explanation_hindi": "",
@@ -102,4 +175,144 @@
       "verification_status": "pending"
     }
   ]
+}
+
+{
+  "question_id": "UPSC-CSP-2025-GS1-A-Q004",
+  "year": 2025,
+  "paper": "GS1",
+  "question_number": 4,
+  "subject": "Economy",
+  "topic": "Corporate Governance",
+  "subtopic": "Business Responsibility and Sustainability Report",
+  "question_type": "statement_based",
+  "difficulty": "unrated",
+  "english": {
+    "question": "Consider the following statements:",
+    "statements": [
+      "I. The Reserve Bank of India mandates all the listed companies in India to submit a Business Responsibility and Sustainability Report (BRSR).",
+      "II. In India, a company submitting a BRSR makes disclosures in the report that are largely non-financial in nature."
+    ],
+    "question_suffix": "Which of the statements given above is/are correct?",
+    "options": {
+      "A": "I only",
+      "B": "II only",
+      "C": "Both I and II",
+      "D": "Neither I nor II"
+    }
+  },
+  "hindi": {
+    "question": "निम्नलिखित कथनों पर विचार कीजिए:",
+    "statements": [
+      "I. भारतीय रिजर्व बैंक भारत में सभी सूचीबद्ध कंपनियों को व्यावसायिक उत्तरदायित्व और स्थिरता रिपोर्ट (बिजनेस रिस्पॉन्सिबिलिटी एंड सस्टेनेबिलिटी रिपोर्ट) (BRSR) प्रस्तुत करने का अधिदेश करता है।",
+      "II. भारत में, व्यावसायिक उत्तरदायित्व और स्थिरता रिपोर्ट (BRSR) प्रस्तुत करने वाली कोई कंपनी, इस रिपोर्ट में उनका प्रकटन करती है जो मुख्यतः गैर-वित्तीय स्वरूप के हैं।"
+    ],
+    "question_suffix": "उपर्युक्त कथनों में से कौन-सा/कौन-से सही है/हैं?",
+    "options": {
+      "A": "केवल I",
+      "B": "केवल II",
+      "C": "I और II दोनों",
+      "D": "न तो I और न ही II"
+    }
+  },
+  "correct_answer": "",
+  "explanation_english": "",
+  "explanation_hindi": "",
+  "source_url": "",
+  "answer_key_reference": "",
+  "verification_status": "pending"
+}
+
+{
+  "question_id": "UPSC-CSP-2025-GS1-A-Q005",
+  "year": 2025,
+  "paper": "GS1",
+  "question_number": 5,
+  "subject": "Economy",
+  "topic": "Agricultural Taxation",
+  "subtopic": "Agricultural Income and Capital Assets",
+  "question_type": "statement_reasoning",
+  "difficulty": "unrated",
+  "english": {
+    "question": "Consider the following statements:",
+    "statements": [
+      "Statement I: In India, income from allied agricultural activities like poultry farming and wool rearing in rural areas is exempted from any tax.",
+      "Statement II: In India, rural agricultural land is not considered a capital asset under the provisions of the Income-tax Act, 1961."
+    ],
+    "question_suffix": "Which one of the following is correct in respect of the above statements?",
+    "options": {
+      "A": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+      "B": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+      "C": "Statement I is correct but Statement II is not correct",
+      "D": "Statement I is not correct but Statement II is correct"
+    }
+  },
+  "hindi": {
+    "question": "निम्नलिखित कथनों पर विचार कीजिए:",
+    "statements": [
+      "कथन I: भारत में, ग्रामीण क्षेत्रों में कुक्कुट-पालन और ऊन उत्पादन जैसे संबद्ध कृषि कार्यकलापों से प्राप्त आय को किसी भी कर से छूट प्राप्त है।",
+      "कथन II: भारत में, आयकर अधिनियम, 1961 के उपबंधों के अधीन, ग्रामीण कृषि भूमि को पूंजीगत परिसंपत्ति नहीं माना जाता है।"
+    ],
+    "question_suffix": "उपर्युक्त कथनों के बारे में, निम्नलिखित में से कौन-सा एक सही है?",
+    "options": {
+      "A": "कथन I और कथन II दोनों सही हैं तथा कथन II, कथन I की व्याख्या करता है",
+      "B": "कथन I और कथन II दोनों सही हैं, किंतु कथन II, कथन I की व्याख्या नहीं करता है",
+      "C": "कथन I सही है किंतु कथन II सही नहीं है",
+      "D": "कथन I सही नहीं है किंतु कथन II सही है"
+    }
+  },
+  "correct_answer": "",
+  "explanation_english": "",
+  "explanation_hindi": "",
+  "source_url": "",
+  "answer_key_reference": "",
+  "verification_status": "pending"
+}
+
+{
+  "question_id": "UPSC-CSP-2025-GS1-A-Q006",
+  "year": 2025,
+  "paper": "GS1",
+  "question_number": 6,
+  "subject": "Economy",
+  "topic": "Critical Minerals",
+  "subtopic": "Minerals Security Partnership and MMDR Act",
+  "question_type": "statement_based",
+  "difficulty": "unrated",
+  "english": {
+    "question": "Consider the following statements:",
+    "statements": [
+      "I. India has joined the Minerals Security Partnership as a member.",
+      "II. India is a resource-rich country in all the 30 critical minerals that it has identified.",
+      "III. The Parliament in 2023 has amended the Mines and Minerals (Development and Regulation) Act, 1957 empowering the Central Government to exclusively auction mining lease and composite licence for certain critical minerals."
+    ],
+    "question_suffix": "Which of the statements given above are correct?",
+    "options": {
+      "A": "I and II only",
+      "B": "II and III only",
+      "C": "I and III only",
+      "D": "I, II and III"
+    }
+  },
+  "hindi": {
+    "question": "निम्नलिखित कथनों पर विचार कीजिए:",
+    "statements": [
+      "I. भारत, खनिज सुरक्षा भागीदारी में एक सदस्य के रूप में सम्मिलित हो गया है।",
+      "II. भारत अपने द्वारा चिन्हित सभी 30 अति आवश्यक खनिजों में साधन-संपन्न है।",
+      "III. संसद ने 2023 में खान और खनिज (विकास और विनियमन) अधिनियम, 1957 में संशोधन कर कुछ अति आवश्यक खनिजों के लिए खनन पट्टा और संयुक्त (कंपोजिट) लाइसेंस की नीलामी केवल केंद्र सरकार द्वारा किए जाने का प्रावधान किया है।"
+    ],
+    "question_suffix": "उपर्युक्त कथनों में से कौन-से सही हैं?",
+    "options": {
+      "A": "केवल I और II",
+      "B": "केवल II और III",
+      "C": "केवल I और III",
+      "D": "I, II और III"
+    }
+  },
+  "correct_answer": "",
+  "explanation_english": "",
+  "explanation_hindi": "",
+  "source_url": "",
+  "answer_key_reference": "",
+  "verification_status": "pending"
 }
