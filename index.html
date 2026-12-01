@@ -272,7 +272,17 @@ document.getElementById("mixBtn").onclick=()=>{mixed=true;qIndex=0;renderQuestio
 document.getElementById("exportData").onclick=()=>{let blob=new Blob([JSON.stringify(db,null,2)],{type:"application/json"}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="prelims28-progress-backup.json";a.click();URL.revokeObjectURL(a.href)}
 document.getElementById("clearData").onclick=()=>{if(confirm("Delete all PRELIMS28 progress and preferences stored in this browser? Export a backup first if needed.")){localStorage.removeItem(KEY);db=loadDB();buildSettings();renderDashboard();renderQuestion();renderRevision();renderFlashcards();renderAnalytics()}}
 document.getElementById("todayLabel").textContent=new Date().toLocaleDateString(undefined,{weekday:"short",day:"numeric",month:"short",year:"numeric"});
-function init(){buildSettings();renderDashboard();renderQuestion();renderRevision();renderFlashcards();renderAnalytics()}
+async function init(){
+  await loadPYQDatabase();
+
+  buildSettings();
+  renderDashboard();
+  renderQuestion();
+  renderRevision();
+  renderFlashcards();
+  renderAnalytics();
+}
+
 init();
  // UPSC PREP 2028 API connection check
 (async function checkUPSCAPI() {
